@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bikes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body {
+            background: rgba(10, 20, 30, 1);
+        }
+
+        #searchInput::placeholder {
+            color: rgb(209, 207, 207);
+            opacity: 1;
+        }
+
+        .btn-vintage {
+            background: #191919;
+            /* or bg-dark */
+            color: #fff;
+            transition: all .3s ease;
+        }
+
+        .btn-vintage:hover {
+            background: rgba(10, 20, 30, 1);
+            color: #050505f0;
+            transform: scale(1.04);
+
+        }
+    </style>
+</head>
+
+<body class="text-light">
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top mb-4">
+  <div class="container">
+
+    <!-- Brand -->
+    <a class="navbar-brand fw-bolder d-flex align-items-center text-white" href="#">
+      <i class="bi bi-car-front-fill fs-3 me-2 text-primary"></i>
+      <span class="fw-bolder">JordanAutoMs</span><br>
+      <small class="ms-2 fw-bold fst-italic text-white" style="font-size:.75rem">cars & superbikes</small>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <button class="btn btn-outline-light d-lg-none ms-2" data-bs-toggle="collapse" data-bs-target="#mobileSearch">
+  <i class="bi bi-search"></i>
+</button>
+
+<div class="collapse bg-dark p-2 d-lg-none text-light" id="mobileSearch">
+  <input type="search" class="form-control bg-black text-light"   placeholder="Search make, model, year...">
+</div>
+
+
+    <!-- Navbar Content -->
+    <div class="collapse navbar-collapse" id="navMain">
+
+      <!-- Nav links -->
+      <ul class="navbar-nav me-auto mt-2 mt-lg-0">
+        <li class="nav-item"><a class="nav-link text-light small" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-light small" href="cars.html">Cars</a></li>
+        <li class="nav-item"><a class="nav-link text-light small" href="bikes.html">Bikes</a></li>
+        <li class="nav-item"><a class="nav-link text-light small" href="newarrivals.html">New Arrivals</a></li>
+        <li class="nav-item"><a class="nav-link text-light small" href="contactus.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link text-light small" href="aboutus.html">About us</a></li>
+      </ul>
+
+      <!-- Search bar (visible from md and up) -->
+      <form class="d-none d-md-flex me-3" style="max-width: 350px;">
+        <div class="input-group">
+          <input id="searchInput" type="search" class="form-control form-control-sm bg-black text-white border-0"
+            placeholder="Search make, model, year..." />
+          <button class="btn btn-secondary btn-sm" type="button" id="searchBtn">
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
+      </form>
+
+      <!-- Icons -->
+      <div class="d-flex">
+        <a class="btn bg-black border-0 btn-sm d-flex justify-content-center align-items-center me-2"
+          style="width: 45px; height: 30px;">
+          <i class="bi bi-cart3 text-light"></i>
+        </a>
+
+        <a class="btn bg-black border-0 btn-sm d-flex justify-content-center align-items-center"
+          style="width: 45px; height: 30px;">
+          <i class="bi bi-person-fill text-light"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+    <div class="container align-items-start justify-content-start py-4 mt-5">
+        <h1 class="text fw-bold" style="color: #979292;">Fom simple Bikes to Super Bike Brands</h1>
+        <p class="text  fw-light " style="color: #979292;">We got it all for you and we deliver right to your doorstep
+        </p>
+    </div>
+
+    <div class="container py-5   mb-4">
+        <div class="row g-4">
+            <!-- Column 1: Toyota Card -->
+            <div class="col-12 col-md-3 position-relative me-md-3" style="height: 240px; width: 260px">
+                <!-- Background Card (Overlay Image with transparency) -->
+                <div class="card position-absolute w-100 h-100 border-0"
+                    style="background-image: url('https://tse3.mm.bing.net/th/id/OIP._BYPMkxBYRKwY2eBbXKaegHaG5?w=500&h=466&rs=1&pid=ImgDetMain&o=7&rm=3'); background-size: cover; background-position: center; opacity: 0.75; ">
+                </div> <!-- Foreground Card (Content) -->
+                <div
+                    class="card position-relative w-100 h-100 border-0 bg-transparent d-flex flex-column justify-content-between p-3">
+                    <!-- Logo at the Top -->
+                    <div class="p-2 rounded bg-light bg-opacity-75 " style="width: 0px; height: 0px;"> <img src=""
+                            class="img-fluid rounded"> </div> <!-- Button at the Bottom --> <a href="#"
+                        class="btn btn-vintage d-flex justify-content-between align-items-center  border-0  px-3 py-2"
+                        style="width: 100%;"> <span style="opacity: 0.75;" class=" text-white">View Bajaj </span>
+                        <i style="color: #fff; opacity: 0.75;"
+                            class="bi bi-arrow-right-short fs-5 font-size: 45px; transform: scaleX(1.5);"></i> </a>
+                </div>
+            </div>
+            <div class="col-12 col-md-3 position-relative me-md-3" style="height: 240px; width: 260px">
+                <!-- Background Card (Overlay Image with transparency) -->
+                <div class="card position-absolute w-100 h-100 border-0"
+                    style="background-image: url('https://tse4.mm.bing.net/th/id/OIP.r_CI5EFakUz1qHpOqUKSdAHaE7?rs=1&pid=ImgDetMain&o=7&rm=3'); background-size: cover; background-position: center; ">
+                </div> <!-- Foreground Card (Content) -->
+                <div
+                    class="card position-relative w-100 h-100 border-0 bg-transparent d-flex flex-column justify-content-between p-3">
+                    <!-- Logo at the Top -->
+                    <div class="p-2 rounded bg-light bg-opacity-75 " style="width: 0px; height: 0px;"> <img src=""
+                            class="img-fluid rounded"> </div> <!-- Button at the Bottom --> <a href="#"
+                        class="btn btn-vintage d-flex justify-content-between align-items-center t border-0  px-3 py-2"
+                        style="width: 100%;"> <span style="opacity: 0.75;" class=" text-white">View Houjue</span>
+                        <i style="color: #fff; opacity: 0.75;"
+                            class="bi bi-arrow-right-short fs-5 font-size: 45px; transform: scaleX(1.5);"></i> </a>
+                </div>
+            </div>
+            <div class="col-12 col-md-3 position-relative me-md-3" style="height: 240px; width: 260px">
+                <!-- Background Card (Overlay Image with transparency) -->
+                <div class="card position-absolute w-100 h-100 border-0"
+                    style="background-image: url('https://tse2.mm.bing.net/th/id/OIP.m06G8usufMW3CagdDT6SDQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3'); background-size: cover; background-position: center; opacity: 0.75; ">
+                </div> <!-- Foreground Card (Content) -->
+                <div
+                    class="card position-relative w-100 h-100 border-0 bg-transparent d-flex flex-column justify-content-between p-3">
+                    <!-- Logo at the Top -->
+                    <div class="p-2 rounded bg-light bg-opacity-75 " style="width: 0px; height: 0px;"> <img src=""
+                            class="img-fluid rounded"> </div> <!-- Button at the Bottom --> <a href="#"
+                        class="btn btn-vintage d-flex justify-content-between align-items-center  border-0  px-3 py-2"
+                        style="width: 100%;"> <span style="opacity: 0.75;" class=" text-white">View CT Bajaj</span>
+                        <i style="color: #fff; opacity: 0.75;"
+                            class="bi bi-arrow-right-short fs-5 font-size: 45px; transform: scaleX(1.5);"></i> </a>
+                </div>
+            </div>
+            <div class="col-12 col-md-3 position-relative me-md-3" style="height: 240px; width: 260px">
+                <!-- Background Card (Overlay Image with transparency) -->
+                <div class="card position-absolute w-100 h-100 border-0"
+                    style="background-image: url('https://th.bing.com/th/id/R.90fb1de01181c815b4627923ee41c965?rik=qfqsozZWKD7xQg&riu=http%3a%2f%2fwallpapercave.com%2fwp%2fwp1892576.jpg&ehk=0lwysTLJPbwnvuIGZ9cOoGD8ixuNLyMQyMVIDSL1pRU%3d&risl=&pid=ImgRaw&r=0'); background-size: cover; background-position: center; opacity: 0.75; ">
+                </div> <!-- Foreground Card (Content) -->
+                <div
+                    class="card position-relative w-100 h-100 border-0 bg-transparent d-flex flex-column justify-content-between p-3">
+                    <!-- Logo at the Top -->
+                    <div class="p-2 rounded bg-light bg-opacity-75 " style="width: 0px; height: 0px;"> <img
+                            src=""
+                            class="img-fluid rounded"> </div> <!-- Button at the Bottom --> <a href="#"
+                        class="btn btn-vintage d-flex justify-content-between align-items-center  border-0  px-3 py-2"
+                        style="width: 100%;"> <span style="opacity: 0.75;" class=" text-white">View BMW </span>
+                        <i style="color: #fff; opacity: 0.75;"
+                            class="bi bi-arrow-right-short fs-5 font-size: 45px; transform: scaleX(1.5);"></i> </a>
+                </div>
+            </div>
+
+            
+             <div class="col-12 col-md-3 position-relative me-md-3" style="height: 240px; width: 260px">
+                <!-- Background Card (Overlay Image with transparency) -->
+                <div class="card position-absolute w-100 h-100 border-0"
+                    style="background-image: url('https://c4.wallpaperflare.com/wallpaper/631/853/243/motorcycles-honda-wallpaper-preview.jpg'); background-size: cover; background-position: center; opacity: 0.75; ">
+                </div> <!-- Foreground Card (Content) -->
+                <div
+                    class="card position-relative w-100 h-100 border-0 bg-transparent d-flex flex-column justify-content-between p-3">
+                    <!-- Logo at the Top -->
+                    <div class="p-2 rounded bg-light bg-opacity-75 " style="width: 0px; height: 0px;"> <img
+                            src=""
+                             class="img-fluid rounded"> </div> <!-- Button at the Bottom --> <a
+                        href="#"
+                        class="btn btn-vintage d-flex justify-content-between align-items-center  border-0  px-3 py-2"
+                        style="width: 100%;"> <span style="opacity: 0.75;" class=" text-white">View Honda</span>
+                        <i style="color: #fff; opacity: 0.75;"
+                            class="bi bi-arrow-right-short fs-5 font-size: 45px; transform: scaleX(1.5);"></i> </a>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-3 position-relative me-md-3" style="height: 240px; width: 260px">
+                <!-- Background Card (Overlay Image with transparency) -->
+                <div class="card position-absolute w-100 h-100 border-0"
+                    style="background-image: url('https://wallpapercat.com/w/full/a/5/0/106776-2016x1513-desktop-hd-kawasaki-ninja-zx-background-photo.jpg'); background-size: cover; background-position: center; opacity: 0.75; ">
+                </div> <!-- Foreground Card (Content) -->
+                <div
+                    class="card position-relative w-100 h-100 border-0 bg-transparent d-flex flex-column justify-content-between p-3">
+                    <!-- Logo at the Top -->
+                    <div class="p-2 rounded bg-light bg-opacity-75 " style="width: 0px; height: 0px;"> <img
+                            src=""
+                            class="img-fluid rounded"> </div> <!-- Button at the Bottom --> <a
+                        href="#"
+                        class="btn btn-vintage d-flex justify-content-between align-items-center  border-0  px-3 py-2"
+                        style="width: 100%;"> <span style="opacity: 0.75;" class=" text-white">View Kawasaki</span>
+                        <i style="color: #fff; opacity: 0.75;"
+                            class="bi bi-arrow-right-short fs-5 font-size: 45px; transform: scaleX(1.5);"></i> </a>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-3 position-relative me-md-3" style="height: 240px; width: 260px">
+                <!-- Background Card (Overlay Image with transparency) -->
+                <div class="card position-absolute w-100 h-100 border-0"
+                    style="background-image: url('https://images5.1000ps.net/images_bikekat/2025/5-Ducati/9182-Panigale_V4_S/005-638575757837101304-ducati-panigale-v4-s.jpg'); background-size: cover; background-position: center; opacity: 0.75; ">
+                </div> <!-- Foreground Card (Content) -->
+                <div
+                    class="card position-relative w-100 h-100 border-0 bg-transparent d-flex flex-column justify-content-between p-3">
+                    <!-- Logo at the Top -->
+                    <div class="p-2 rounded bg-light bg-opacity-75 " style="width: 0px; height: 0px;"> <img
+                            src=""
+                             class="img-fluid rounded"> </div> <!-- Button at the Bottom --> <a
+                        href="#"
+                        class="btn btn-vintage d-flex justify-content-between align-items-center  border-0  px-3 py-2"
+                        style="width: 100%;"> <span style="opacity: 0.75;" class=" text-white">View Dukati</span>
+                        <i style="color: #fff; opacity: 0.75;"
+                            class="bi bi-arrow-right-short fs-5 font-size: 45px; transform: scaleX(1.5);"></i> </a>
+                </div>
+            </div>
+            <div class="col-12 col-md-3 position-relative me-md-3" style="height: 240px; width: 260px">
+                <!-- Background Card (Overlay Image with transparency) -->
+                <div class="card position-absolute w-100 h-100 border-0"
+                    style="background-image: url('https://wallpapercave.com/wp/wp3732626.jpg'); background-size: cover; background-position: center; opacity: 0.75; ">
+                </div> <!-- Foreground Card (Content) -->
+                <div
+                    class="card position-relative w-100 h-100 border-0 bg-transparent d-flex flex-column justify-content-between p-3">
+                    <!-- Logo at the Top -->
+                    <div class="p-2 rounded bg-light bg-opacity-75 " style="width: 0px; height: 0px;"> <img
+                            src=""
+                            class="img-fluid rounded"> </div> <!-- Button at the Bottom --> <a
+                        href="#"
+                        class="btn btn-vintage d-flex justify-content-between align-items-center  border-0  px-3 py-2"
+                        style="width: 100%;"> <span style="opacity: 0.75;" class=" text-white">View Yamaha</span>
+                        <i style="color: #fff; opacity: 0.75;"
+                            class="bi bi-arrow-right-short fs-5 font-size: 45px; transform: scaleX(1.5);"></i> </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="w-100" style="border-top: 1px solid rgba(255,255,255,0.2); background: rgba(10, 20, 30, 1);">
+        <div class="container py-4">
+            <div class="row text-start text-white">
+
+                <!-- Company -->
+                <div class="col-6 col-md-3 mb-3">
+                    <h5 class="fw-normal mb-2">Company</h5>
+                    <p class="fw-light small mb-1">About Us</p>
+                    <p class="fw-light small mb-1">Careers</p>
+                    <p class="fw-light small mb-1">Press</p>
+                </div>
+
+                <!-- Vehicles -->
+                <div class="col-6 col-md-3 mb-3">
+                    <h5 class="fw-normal mb-2">Vehicles</h5>
+                    <p class="fw-light small mb-1">Cars</p>
+                    <p class="fw-light small mb-1">Bikes</p>
+                    <p class="fw-light small mb-1">Electric</p>
+                    <p class="fw-light small mb-1">New Arrivals</p>
+                </div>
+
+                <!-- Support -->
+                <div class="col-6 col-md-3 mb-3">
+                    <h5 class="fw-normal mb-2">Support</h5>
+                    <p class="fw-light small mb-1">Contact Us</p>
+                    <p class="fw-light small mb-1">FAQ</p>
+                    <p class="fw-light small mb-1">Financing</p>
+                </div>
+
+                <!-- Legal -->
+                <div class="col-6 col-md-3 mb-3">
+                    <h5 class="fw-normal mb-2">Legal</h5>
+                    <p class="fw-light small mb-1">Privacy Policy</p>
+                    <p class="fw-light small mb-1">Terms of Service</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- Bottom Footer -->
+
+    <div class="container py-3" style="border-top: 1px solid rgba(255,255,255,0.2); background: rgba(10, 20, 30, 1);">
+        <p class="text-center text-white fw-lighter fst-italic small mb-0">
+            &copy;Jordan Automobiles 2025 All rights reserved
+        </p>
+
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
